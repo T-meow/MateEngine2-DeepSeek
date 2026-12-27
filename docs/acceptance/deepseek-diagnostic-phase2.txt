@@ -1,0 +1,20 @@
+PASS original_providers_preserved
+PASS deepseek_labels
+PASS official_base_url
+PASS model_filter
+PASS default_model_preference
+PASS missing_default_uses_first_returned
+PASS dropdown_five_options
+PASS restart_provider_persisted
+PASS restart_model_persisted
+PASS restart_dpapi_key_roundtrip
+PASS restart_reasoning_persisted
+PASS reasoning_high_in_body
+PASS reasoning_body_none
+PASS reasoning_body_low
+PASS reasoning_body_high
+PASS reasoning_body_max
+PASS openai_body_untouched
+PASS unknown_provider_falls_back_local
+PASS cleared_state_restored
+DIAG_RESULT=PASS_PHASE_2

@@ -1,0 +1,13 @@
+PASS original_providers_preserved
+PASS deepseek_labels
+PASS official_base_url
+PASS model_filter
+PASS default_model_preference
+PASS missing_default_uses_first_returned
+PASS dropdown_five_options
+PASS provider_four_selected
+PASS empty_key_original_prompt
+PASS cloud_rows_enabled_without_local_gate
+PASS synthetic_key_dpapi_only
+PASS phase1_left_state_for_restart
+DIAG_RESULT=PASS_PHASE_1
